@@ -2,682 +2,682 @@
   "metadata": "Sector stocks -- 6 sectors x 10",
   "top_gainers": [
     {
-      "ticker": "FFIV",
-      "price": "389.57",
-      "change_amount": "57.85",
-      "change_percentage": "17.4394%",
-      "volume": "1793154",
+      "ticker": "BIIB",
+      "price": "308.25",
+      "change_amount": "48.58",
+      "change_percentage": "18.7084%",
+      "volume": "5834839",
       "market_cap": 0
     },
     {
-      "ticker": "PANW",
-      "price": "469.13",
-      "change_amount": "64.55",
-      "change_percentage": "15.9548%",
-      "volume": "11738878",
+      "ticker": "FFIV",
+      "price": "391.90",
+      "change_amount": "60.18",
+      "change_percentage": "18.1418%",
+      "volume": "2850316",
       "market_cap": 0
     },
     {
       "ticker": "ZS",
-      "price": "306.69",
-      "change_amount": "41.75",
-      "change_percentage": "15.7602%",
-      "volume": "4681322",
+      "price": "302.75",
+      "change_amount": "37.81",
+      "change_percentage": "14.2712%",
+      "volume": "6930768",
       "market_cap": 0
     },
     {
-      "ticker": "BIIB",
-      "price": "300.55",
-      "change_amount": "40.88",
-      "change_percentage": "15.7431%",
-      "volume": "3406241",
+      "ticker": "PANW",
+      "price": "461.91",
+      "change_amount": "57.33",
+      "change_percentage": "14.1703%",
+      "volume": "19994500",
       "market_cap": 0
     },
     {
       "ticker": "CRWD",
-      "price": "275.71",
-      "change_amount": "36.46",
-      "change_percentage": "15.2393%",
-      "volume": "14570327",
-      "market_cap": 0
-    },
-    {
-      "ticker": "CSCO",
-      "price": "110.33",
-      "change_amount": "8.89",
-      "change_percentage": "8.7687%",
-      "volume": "18516654",
+      "price": "271.62",
+      "change_amount": "32.37",
+      "change_percentage": "13.5298%",
+      "volume": "22982907",
       "market_cap": 0
     },
     {
       "ticker": "ENTG",
-      "price": "166.88",
-      "change_amount": "13.21",
-      "change_percentage": "8.5963%",
-      "volume": "1103690",
+      "price": "170.78",
+      "change_amount": "17.11",
+      "change_percentage": "11.1342%",
+      "volume": "4282805",
       "market_cap": 0
     },
     {
       "ticker": "NXPI",
-      "price": "283.12",
-      "change_amount": "19.61",
-      "change_percentage": "7.4418%",
-      "volume": "2053645",
+      "price": "286.82",
+      "change_amount": "23.31",
+      "change_percentage": "8.8460%",
+      "volume": "5222170",
       "market_cap": 0
     },
     {
       "ticker": "IBM",
-      "price": "270.79",
-      "change_amount": "18.13",
-      "change_percentage": "7.1737%",
-      "volume": "7071147",
+      "price": "274.67",
+      "change_amount": "22.01",
+      "change_percentage": "8.7113%",
+      "volume": "13448352",
       "market_cap": 0
     },
     {
-      "ticker": "MKSI",
-      "price": "224.15",
-      "change_amount": "13.68",
-      "change_percentage": "6.4997%",
-      "volume": "593582",
-      "market_cap": 0
-    },
-    {
-      "ticker": "DELL",
-      "price": "379.81",
-      "change_amount": "22.67",
-      "change_percentage": "6.3461%",
-      "volume": "4873797",
+      "ticker": "CSCO",
+      "price": "109.06",
+      "change_amount": "7.62",
+      "change_percentage": "7.5118%",
+      "volume": "32469697",
       "market_cap": 0
     },
     {
       "ticker": "AMD",
-      "price": "485.10",
-      "change_amount": "27.35",
-      "change_percentage": "5.9749%",
-      "volume": "16796294",
+      "price": "490.43",
+      "change_amount": "32.68",
+      "change_percentage": "7.1393%",
+      "volume": "28065434",
+      "market_cap": 0
+    },
+    {
+      "ticker": "MKSI",
+      "price": "223.27",
+      "change_amount": "12.80",
+      "change_percentage": "6.0816%",
+      "volume": "1296571",
+      "market_cap": 0
+    },
+    {
+      "ticker": "LRCX",
+      "price": "210.94",
+      "change_amount": "11.83",
+      "change_percentage": "5.9414%",
+      "volume": "11712799",
       "market_cap": 0
     }
   ],
   "top_losers": [
     {
-      "ticker": "CRM",
-      "price": "179.08",
-      "change_amount": "-13.29",
-      "change_percentage": "-6.9086%",
-      "volume": "17561575",
-      "market_cap": 0
-    },
-    {
-      "ticker": "MRNA",
-      "price": "239.35",
-      "change_amount": "-13.32",
-      "change_percentage": "-5.2717%",
-      "volume": "5038712",
-      "market_cap": 0
-    },
-    {
       "ticker": "SNOW",
-      "price": "286.36",
-      "change_amount": "-12.39",
-      "change_percentage": "-4.1490%",
-      "volume": "11260623",
+      "price": "283.61",
+      "change_amount": "-15.14",
+      "change_percentage": "-5.0678%",
+      "volume": "16937018",
       "market_cap": 0
     },
     {
-      "ticker": "TEAM",
-      "price": "140.81",
-      "change_amount": "-3.96",
-      "change_percentage": "-2.7319%",
-      "volume": "1637723",
-      "market_cap": 0
-    },
-    {
-      "ticker": "NOW",
-      "price": "87.83",
-      "change_amount": "-2.22",
-      "change_percentage": "-2.4600%",
-      "volume": "16842651",
+      "ticker": "CRM",
+      "price": "182.88",
+      "change_amount": "-9.49",
+      "change_percentage": "-4.9332%",
+      "volume": "25183757",
       "market_cap": 0
     },
     {
       "ticker": "META",
-      "price": "630.65",
-      "change_amount": "-15.65",
-      "change_percentage": "-2.4215%",
-      "volume": "5339324",
+      "price": "627.51",
+      "change_amount": "-18.79",
+      "change_percentage": "-2.9073%",
+      "volume": "10399298",
+      "market_cap": 0
+    },
+    {
+      "ticker": "MRNA",
+      "price": "245.96",
+      "change_amount": "-6.71",
+      "change_percentage": "-2.6556%",
+      "volume": "8299237",
+      "market_cap": 0
+    },
+    {
+      "ticker": "NOW",
+      "price": "87.75",
+      "change_amount": "-2.29",
+      "change_percentage": "-2.5433%",
+      "volume": "27072611",
       "market_cap": 0
     },
     {
       "ticker": "ADBE",
       "price": "217.81",
       "change_amount": "-5.00",
-      "change_percentage": "-2.2418%",
-      "volume": "1769207",
-      "market_cap": 0
-    },
-    {
-      "ticker": "NFLX",
-      "price": "58.96",
-      "change_amount": "-1.24",
-      "change_percentage": "-2.0598%",
-      "volume": "15382186",
-      "market_cap": 0
-    },
-    {
-      "ticker": "PFE",
-      "price": "28.07",
-      "change_amount": "-0.54",
-      "change_percentage": "-1.8700%",
-      "volume": "10244750",
+      "change_percentage": "-2.2441%",
+      "volume": "4020668",
       "market_cap": 0
     },
     {
       "ticker": "MSFT",
-      "price": "467.72",
-      "change_amount": "-8.82",
-      "change_percentage": "-1.8508%",
-      "volume": "10206119",
+      "price": "467.11",
+      "change_amount": "-9.43",
+      "change_percentage": "-1.9788%",
+      "volume": "20273463",
+      "market_cap": 0
+    },
+    {
+      "ticker": "TEAM",
+      "price": "142.33",
+      "change_amount": "-2.44",
+      "change_percentage": "-1.6854%",
+      "volume": "3213438",
+      "market_cap": 0
+    },
+    {
+      "ticker": "AMZN",
+      "price": "258.78",
+      "change_amount": "-3.69",
+      "change_percentage": "-1.4059%",
+      "volume": "34560670",
       "market_cap": 0
     },
     {
       "ticker": "LLY",
-      "price": "1386.31",
-      "change_amount": "-24.24",
-      "change_percentage": "-1.7185%",
-      "volume": "1090367",
+      "price": "1390.95",
+      "change_amount": "-19.60",
+      "change_percentage": "-1.3895%",
+      "volume": "2600657",
       "market_cap": 0
     },
     {
-      "ticker": "NVDA",
-      "price": "149.51",
-      "change_amount": "-2.21",
-      "change_percentage": "-1.4566%",
-      "volume": "178666715",
+      "ticker": "GILD",
+      "price": "171.80",
+      "change_amount": "-2.41",
+      "change_percentage": "-1.3834%",
+      "volume": "5159336",
+      "market_cap": 0
+    },
+    {
+      "ticker": "VRTX",
+      "price": "532.75",
+      "change_amount": "-7.12",
+      "change_percentage": "-1.3188%",
+      "volume": "1018898",
       "market_cap": 0
     }
   ],
   "tech_all": [
     {
-      "ticker": "FFIV",
-      "price": "389.57",
-      "change_amount": "57.85",
-      "change_percentage": "17.4394%",
-      "volume": "1793154",
+      "ticker": "BIIB",
+      "price": "308.25",
+      "change_amount": "48.58",
+      "change_percentage": "18.7084%",
+      "volume": "5834839",
       "market_cap": 0
     },
     {
-      "ticker": "PANW",
-      "price": "469.13",
-      "change_amount": "64.55",
-      "change_percentage": "15.9548%",
-      "volume": "11738878",
+      "ticker": "FFIV",
+      "price": "391.90",
+      "change_amount": "60.18",
+      "change_percentage": "18.1418%",
+      "volume": "2850316",
       "market_cap": 0
     },
     {
       "ticker": "ZS",
-      "price": "306.69",
-      "change_amount": "41.75",
-      "change_percentage": "15.7602%",
-      "volume": "4681322",
+      "price": "302.75",
+      "change_amount": "37.81",
+      "change_percentage": "14.2712%",
+      "volume": "6930768",
       "market_cap": 0
     },
     {
-      "ticker": "BIIB",
-      "price": "300.55",
-      "change_amount": "40.88",
-      "change_percentage": "15.7431%",
-      "volume": "3406241",
+      "ticker": "PANW",
+      "price": "461.91",
+      "change_amount": "57.33",
+      "change_percentage": "14.1703%",
+      "volume": "19994500",
       "market_cap": 0
     },
     {
       "ticker": "CRWD",
-      "price": "275.71",
-      "change_amount": "36.46",
-      "change_percentage": "15.2393%",
-      "volume": "14570327",
-      "market_cap": 0
-    },
-    {
-      "ticker": "CSCO",
-      "price": "110.33",
-      "change_amount": "8.89",
-      "change_percentage": "8.7687%",
-      "volume": "18516654",
+      "price": "271.62",
+      "change_amount": "32.37",
+      "change_percentage": "13.5298%",
+      "volume": "22982907",
       "market_cap": 0
     },
     {
       "ticker": "ENTG",
-      "price": "166.88",
-      "change_amount": "13.21",
-      "change_percentage": "8.5963%",
-      "volume": "1103690",
+      "price": "170.78",
+      "change_amount": "17.11",
+      "change_percentage": "11.1342%",
+      "volume": "4282805",
       "market_cap": 0
     },
     {
       "ticker": "NXPI",
-      "price": "283.12",
-      "change_amount": "19.61",
-      "change_percentage": "7.4418%",
-      "volume": "2053645",
+      "price": "286.82",
+      "change_amount": "23.31",
+      "change_percentage": "8.8460%",
+      "volume": "5222170",
       "market_cap": 0
     },
     {
       "ticker": "IBM",
-      "price": "270.79",
-      "change_amount": "18.13",
-      "change_percentage": "7.1737%",
-      "volume": "7071147",
+      "price": "274.67",
+      "change_amount": "22.01",
+      "change_percentage": "8.7113%",
+      "volume": "13448352",
       "market_cap": 0
     },
     {
-      "ticker": "MKSI",
-      "price": "224.15",
-      "change_amount": "13.68",
-      "change_percentage": "6.4997%",
-      "volume": "593582",
-      "market_cap": 0
-    },
-    {
-      "ticker": "DELL",
-      "price": "379.81",
-      "change_amount": "22.67",
-      "change_percentage": "6.3461%",
-      "volume": "4873797",
+      "ticker": "CSCO",
+      "price": "109.06",
+      "change_amount": "7.62",
+      "change_percentage": "7.5118%",
+      "volume": "32469697",
       "market_cap": 0
     },
     {
       "ticker": "AMD",
-      "price": "485.10",
-      "change_amount": "27.35",
-      "change_percentage": "5.9749%",
-      "volume": "16796294",
+      "price": "490.43",
+      "change_amount": "32.68",
+      "change_percentage": "7.1393%",
+      "volume": "28065434",
       "market_cap": 0
     },
     {
-      "ticker": "TER",
-      "price": "255.22",
-      "change_amount": "14.22",
-      "change_percentage": "5.9004%",
-      "volume": "1307605",
-      "market_cap": 0
-    },
-    {
-      "ticker": "MU",
-      "price": "761.47",
-      "change_amount": "41.96",
-      "change_percentage": "5.8311%",
-      "volume": "23371046",
-      "market_cap": 0
-    },
-    {
-      "ticker": "LITE",
-      "price": "619.50",
-      "change_amount": "32.18",
-      "change_percentage": "5.4791%",
-      "volume": "2771935",
+      "ticker": "MKSI",
+      "price": "223.27",
+      "change_amount": "12.80",
+      "change_percentage": "6.0816%",
+      "volume": "1296571",
       "market_cap": 0
     },
     {
       "ticker": "LRCX",
-      "price": "209.54",
-      "change_amount": "10.43",
-      "change_percentage": "5.2383%",
-      "volume": "4743733",
+      "price": "210.94",
+      "change_amount": "11.83",
+      "change_percentage": "5.9414%",
+      "volume": "11712799",
       "market_cap": 0
     },
     {
-      "ticker": "MRVL",
-      "price": "161.69",
-      "change_amount": "7.78",
-      "change_percentage": "5.0513%",
-      "volume": "22822768",
+      "ticker": "MU",
+      "price": "761.10",
+      "change_amount": "41.59",
+      "change_percentage": "5.7803%",
+      "volume": "34335031",
       "market_cap": 0
     },
     {
-      "ticker": "COHR",
-      "price": "273.04",
-      "change_amount": "12.40",
-      "change_percentage": "4.7556%",
-      "volume": "4068951",
+      "ticker": "TER",
+      "price": "254.92",
+      "change_amount": "13.92",
+      "change_percentage": "5.7759%",
+      "volume": "3572169",
+      "market_cap": 0
+    },
+    {
+      "ticker": "DELL",
+      "price": "376.18",
+      "change_amount": "19.03",
+      "change_percentage": "5.3283%",
+      "volume": "7307346",
       "market_cap": 0
     },
     {
       "ticker": "KLAC",
-      "price": "153.32",
-      "change_amount": "6.36",
-      "change_percentage": "4.3277%",
-      "volume": "3452847",
+      "price": "154.29",
+      "change_amount": "7.33",
+      "change_percentage": "4.9878%",
+      "volume": "8606979",
       "market_cap": 0
     },
     {
-      "ticker": "DDOG",
-      "price": "195.90",
-      "change_amount": "7.90",
-      "change_percentage": "4.1995%",
-      "volume": "3708511",
+      "ticker": "MRVL",
+      "price": "161.45",
+      "change_amount": "7.53",
+      "change_percentage": "4.8922%",
+      "volume": "35805767",
       "market_cap": 0
     },
     {
       "ticker": "ASML",
-      "price": "1362.82",
-      "change_amount": "51.37",
-      "change_percentage": "3.9170%",
-      "volume": "1143234",
+      "price": "1368.22",
+      "change_amount": "56.77",
+      "change_percentage": "4.3288%",
+      "volume": "1776029",
       "market_cap": 0
     },
     {
-      "ticker": "AMAT",
-      "price": "343.71",
-      "change_amount": "12.48",
-      "change_percentage": "3.7678%",
-      "volume": "2489999",
+      "ticker": "LITE",
+      "price": "612.64",
+      "change_amount": "25.32",
+      "change_percentage": "4.3111%",
+      "volume": "4115080",
       "market_cap": 0
     },
     {
       "ticker": "INTC",
-      "price": "62.45",
-      "change_amount": "1.95",
-      "change_percentage": "3.2231%",
-      "volume": "59346918",
+      "price": "63.06",
+      "change_amount": "2.56",
+      "change_percentage": "4.2314%",
+      "volume": "100480231",
       "market_cap": 0
     },
     {
-      "ticker": "EXTR",
-      "price": "28.43",
-      "change_amount": "0.82",
-      "change_percentage": "2.9699%",
-      "volume": "393101",
+      "ticker": "AMAT",
+      "price": "344.08",
+      "change_amount": "12.85",
+      "change_percentage": "3.8795%",
+      "volume": "5707600",
+      "market_cap": 0
+    },
+    {
+      "ticker": "COHR",
+      "price": "270.04",
+      "change_amount": "9.40",
+      "change_percentage": "3.6065%",
+      "volume": "5809476",
       "market_cap": 0
     },
     {
       "ticker": "TXN",
-      "price": "292.77",
-      "change_amount": "7.92",
-      "change_percentage": "2.7804%",
-      "volume": "2423815",
+      "price": "294.63",
+      "change_amount": "9.78",
+      "change_percentage": "3.4334%",
+      "volume": "5423492",
       "market_cap": 0
     },
     {
       "ticker": "ARM",
-      "price": "178.09",
-      "change_amount": "4.27",
-      "change_percentage": "2.4566%",
-      "volume": "4515685",
-      "market_cap": 0
-    },
-    {
-      "ticker": "CIEN",
-      "price": "298.08",
-      "change_amount": "6.75",
-      "change_percentage": "2.3152%",
-      "volume": "1016240",
+      "price": "179.63",
+      "change_amount": "5.81",
+      "change_percentage": "3.3425%",
+      "volume": "8196144",
       "market_cap": 0
     },
     {
       "ticker": "ON",
-      "price": "71.34",
-      "change_amount": "1.58",
-      "change_percentage": "2.2649%",
-      "volume": "3018387",
+      "price": "71.55",
+      "change_amount": "1.79",
+      "change_percentage": "2.5659%",
+      "volume": "8843587",
       "market_cap": 0
     },
     {
-      "ticker": "ANET",
-      "price": "203.03",
-      "change_amount": "4.15",
-      "change_percentage": "2.0842%",
-      "volume": "5007643",
-      "market_cap": 0
-    },
-    {
-      "ticker": "SMCI",
-      "price": "26.02",
-      "change_amount": "0.44",
-      "change_percentage": "1.7201%",
-      "volume": "26684811",
-      "market_cap": 0
-    },
-    {
-      "ticker": "NVO",
-      "price": "41.84",
-      "change_amount": "0.63",
-      "change_percentage": "1.5288%",
-      "volume": "5586754",
-      "market_cap": 0
-    },
-    {
-      "ticker": "ORCL",
-      "price": "108.57",
-      "change_amount": "1.38",
-      "change_percentage": "1.2874%",
-      "volume": "16538582",
-      "market_cap": 0
-    },
-    {
-      "ticker": "TSM",
-      "price": "374.98",
-      "change_amount": "4.37",
-      "change_percentage": "1.1791%",
-      "volume": "5072470",
-      "market_cap": 0
-    },
-    {
-      "ticker": "TSLA",
-      "price": "427.38",
-      "change_amount": "2.79",
-      "change_percentage": "0.6571%",
-      "volume": "15339779",
-      "market_cap": 0
-    },
-    {
-      "ticker": "AVGO",
-      "price": "341.75",
-      "change_amount": "1.39",
-      "change_percentage": "0.4084%",
-      "volume": "7730525",
+      "ticker": "EXTR",
+      "price": "28.25",
+      "change_amount": "0.64",
+      "change_percentage": "2.3180%",
+      "volume": "1572370",
       "market_cap": 0
     },
     {
       "ticker": "QCOM",
-      "price": "165.89",
-      "change_amount": "0.21",
-      "change_percentage": "0.1268%",
-      "volume": "3559159",
+      "price": "169.03",
+      "change_amount": "3.35",
+      "change_percentage": "2.0220%",
+      "volume": "8606222",
       "market_cap": 0
     },
     {
-      "ticker": "SNPS",
-      "price": "427.72",
+      "ticker": "TSM",
+      "price": "376.05",
+      "change_amount": "5.44",
+      "change_percentage": "1.4679%",
+      "volume": "9544667",
+      "market_cap": 0
+    },
+    {
+      "ticker": "SMCI",
+      "price": "25.93",
+      "change_amount": "0.35",
+      "change_percentage": "1.3683%",
+      "volume": "36099196",
+      "market_cap": 0
+    },
+    {
+      "ticker": "DDOG",
+      "price": "190.53",
+      "change_amount": "2.53",
+      "change_percentage": "1.3457%",
+      "volume": "7524833",
+      "market_cap": 0
+    },
+    {
+      "ticker": "ANET",
+      "price": "201.15",
+      "change_amount": "2.27",
+      "change_percentage": "1.1414%",
+      "volume": "9348810",
+      "market_cap": 0
+    },
+    {
+      "ticker": "AVGO",
+      "price": "344.08",
+      "change_amount": "3.72",
+      "change_percentage": "1.0930%",
+      "volume": "15572576",
+      "market_cap": 0
+    },
+    {
+      "ticker": "NVO",
+      "price": "41.58",
       "change_amount": "0.37",
-      "change_percentage": "0.0866%",
-      "volume": "632872",
+      "change_percentage": "0.8978%",
+      "volume": "9334549",
       "market_cap": 0
     },
     {
-      "ticker": "CDNS",
-      "price": "306.70",
-      "change_amount": "-0.40",
-      "change_percentage": "-0.1303%",
-      "volume": "901300",
-      "market_cap": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "price": "291.10",
-      "change_amount": "-0.53",
-      "change_percentage": "-0.1817%",
-      "volume": "11053693",
-      "market_cap": 0
-    },
-    {
-      "ticker": "REGN",
-      "price": "994.27",
-      "change_amount": "-4.34",
-      "change_percentage": "-0.4346%",
-      "volume": "187320",
+      "ticker": "CIEN",
+      "price": "293.40",
+      "change_amount": "2.06",
+      "change_percentage": "0.7071%",
+      "volume": "2175891",
       "market_cap": 0
     },
     {
       "ticker": "CRDO",
-      "price": "112.52",
-      "change_amount": "-0.50",
-      "change_percentage": "-0.4424%",
-      "volume": "7226804",
+      "price": "113.55",
+      "change_amount": "0.53",
+      "change_percentage": "0.4689%",
+      "volume": "11382728",
       "market_cap": 0
     },
     {
-      "ticker": "PLTR",
-      "price": "182.99",
-      "change_amount": "-0.85",
-      "change_percentage": "-0.4624%",
-      "volume": "7672127",
+      "ticker": "ORCL",
+      "price": "107.69",
+      "change_amount": "0.50",
+      "change_percentage": "0.4665%",
+      "volume": "26234087",
+      "market_cap": 0
+    },
+    {
+      "ticker": "REGN",
+      "price": "1001.37",
+      "change_amount": "2.76",
+      "change_percentage": "0.2764%",
+      "volume": "604636",
+      "market_cap": 0
+    },
+    {
+      "ticker": "TSLA",
+      "price": "424.76",
+      "change_amount": "0.17",
+      "change_percentage": "0.0400%",
+      "volume": "24072209",
+      "market_cap": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "price": "291.71",
+      "change_amount": "0.08",
+      "change_percentage": "0.0274%",
+      "volume": "27535654",
       "market_cap": 0
     },
     {
       "ticker": "MRK",
-      "price": "141.83",
-      "change_amount": "-0.89",
-      "change_percentage": "-0.6250%",
-      "volume": "3129280",
+      "price": "142.75",
+      "change_amount": "0.03",
+      "change_percentage": "0.0210%",
+      "volume": "6988851",
       "market_cap": 0
     },
     {
-      "ticker": "AMZN",
-      "price": "259.62",
-      "change_amount": "-2.85",
-      "change_percentage": "-1.0858%",
-      "volume": "18541967",
+      "ticker": "CDNS",
+      "price": "306.20",
+      "change_amount": "-0.90",
+      "change_percentage": "-0.2931%",
+      "volume": "2077634",
       "market_cap": 0
     },
     {
-      "ticker": "AMGN",
-      "price": "476.90",
-      "change_amount": "-5.50",
-      "change_percentage": "-1.1401%",
-      "volume": "595660",
-      "market_cap": 0
-    },
-    {
-      "ticker": "GILD",
-      "price": "172.01",
-      "change_amount": "-2.20",
-      "change_percentage": "-1.2628%",
-      "volume": "2371094",
-      "market_cap": 0
-    },
-    {
-      "ticker": "AAPL",
-      "price": "346.07",
-      "change_amount": "-4.88",
-      "change_percentage": "-1.3891%",
-      "volume": "18470078",
-      "market_cap": 0
-    },
-    {
-      "ticker": "VRTX",
-      "price": "532.33",
-      "change_amount": "-7.54",
-      "change_percentage": "-1.3976%",
-      "volume": "388965",
-      "market_cap": 0
-    },
-    {
-      "ticker": "NVDA",
-      "price": "149.51",
-      "change_amount": "-2.21",
-      "change_percentage": "-1.4566%",
-      "volume": "178666715",
-      "market_cap": 0
-    },
-    {
-      "ticker": "LLY",
-      "price": "1386.31",
-      "change_amount": "-24.24",
-      "change_percentage": "-1.7185%",
-      "volume": "1090367",
-      "market_cap": 0
-    },
-    {
-      "ticker": "MSFT",
-      "price": "467.72",
-      "change_amount": "-8.82",
-      "change_percentage": "-1.8508%",
-      "volume": "10206119",
-      "market_cap": 0
-    },
-    {
-      "ticker": "PFE",
-      "price": "28.07",
-      "change_amount": "-0.54",
-      "change_percentage": "-1.8700%",
-      "volume": "10244750",
+      "ticker": "SNPS",
+      "price": "425.95",
+      "change_amount": "-1.40",
+      "change_percentage": "-0.3276%",
+      "volume": "1481401",
       "market_cap": 0
     },
     {
       "ticker": "NFLX",
-      "price": "58.96",
-      "change_amount": "-1.24",
-      "change_percentage": "-2.0598%",
-      "volume": "15382186",
+      "price": "59.78",
+      "change_amount": "-0.42",
+      "change_percentage": "-0.6977%",
+      "volume": "32852959",
+      "market_cap": 0
+    },
+    {
+      "ticker": "NVDA",
+      "price": "150.57",
+      "change_amount": "-1.15",
+      "change_percentage": "-0.7580%",
+      "volume": "262985282",
+      "market_cap": 0
+    },
+    {
+      "ticker": "AMGN",
+      "price": "477.52",
+      "change_amount": "-4.88",
+      "change_percentage": "-1.0116%",
+      "volume": "1640156",
+      "market_cap": 0
+    },
+    {
+      "ticker": "PFE",
+      "price": "28.32",
+      "change_amount": "-0.29",
+      "change_percentage": "-1.0136%",
+      "volume": "20745683",
+      "market_cap": 0
+    },
+    {
+      "ticker": "PLTR",
+      "price": "181.77",
+      "change_amount": "-2.07",
+      "change_percentage": "-1.1260%",
+      "volume": "15267815",
+      "market_cap": 0
+    },
+    {
+      "ticker": "AAPL",
+      "price": "346.85",
+      "change_amount": "-4.10",
+      "change_percentage": "-1.1683%",
+      "volume": "33063171",
+      "market_cap": 0
+    },
+    {
+      "ticker": "VRTX",
+      "price": "532.75",
+      "change_amount": "-7.12",
+      "change_percentage": "-1.3188%",
+      "volume": "1018898",
+      "market_cap": 0
+    },
+    {
+      "ticker": "GILD",
+      "price": "171.80",
+      "change_amount": "-2.41",
+      "change_percentage": "-1.3834%",
+      "volume": "5159336",
+      "market_cap": 0
+    },
+    {
+      "ticker": "LLY",
+      "price": "1390.95",
+      "change_amount": "-19.60",
+      "change_percentage": "-1.3895%",
+      "volume": "2600657",
+      "market_cap": 0
+    },
+    {
+      "ticker": "AMZN",
+      "price": "258.78",
+      "change_amount": "-3.69",
+      "change_percentage": "-1.4059%",
+      "volume": "34560670",
+      "market_cap": 0
+    },
+    {
+      "ticker": "TEAM",
+      "price": "142.33",
+      "change_amount": "-2.44",
+      "change_percentage": "-1.6854%",
+      "volume": "3213438",
+      "market_cap": 0
+    },
+    {
+      "ticker": "MSFT",
+      "price": "467.11",
+      "change_amount": "-9.43",
+      "change_percentage": "-1.9788%",
+      "volume": "20273463",
       "market_cap": 0
     },
     {
       "ticker": "ADBE",
       "price": "217.81",
       "change_amount": "-5.00",
-      "change_percentage": "-2.2418%",
-      "volume": "1769207",
-      "market_cap": 0
-    },
-    {
-      "ticker": "META",
-      "price": "630.65",
-      "change_amount": "-15.65",
-      "change_percentage": "-2.4215%",
-      "volume": "5339324",
+      "change_percentage": "-2.2441%",
+      "volume": "4020668",
       "market_cap": 0
     },
     {
       "ticker": "NOW",
-      "price": "87.83",
-      "change_amount": "-2.22",
-      "change_percentage": "-2.4600%",
-      "volume": "16842651",
-      "market_cap": 0
-    },
-    {
-      "ticker": "TEAM",
-      "price": "140.81",
-      "change_amount": "-3.96",
-      "change_percentage": "-2.7319%",
-      "volume": "1637723",
-      "market_cap": 0
-    },
-    {
-      "ticker": "SNOW",
-      "price": "286.36",
-      "change_amount": "-12.39",
-      "change_percentage": "-4.1490%",
-      "volume": "11260623",
+      "price": "87.75",
+      "change_amount": "-2.29",
+      "change_percentage": "-2.5433%",
+      "volume": "27072611",
       "market_cap": 0
     },
     {
       "ticker": "MRNA",
-      "price": "239.35",
-      "change_amount": "-13.32",
-      "change_percentage": "-5.2717%",
-      "volume": "5038712",
+      "price": "245.96",
+      "change_amount": "-6.71",
+      "change_percentage": "-2.6556%",
+      "volume": "8299237",
+      "market_cap": 0
+    },
+    {
+      "ticker": "META",
+      "price": "627.51",
+      "change_amount": "-18.79",
+      "change_percentage": "-2.9073%",
+      "volume": "10399298",
       "market_cap": 0
     },
     {
       "ticker": "CRM",
-      "price": "179.08",
-      "change_amount": "-13.29",
-      "change_percentage": "-6.9086%",
-      "volume": "17561575",
+      "price": "182.88",
+      "change_amount": "-9.49",
+      "change_percentage": "-4.9332%",
+      "volume": "25183757",
+      "market_cap": 0
+    },
+    {
+      "ticker": "SNOW",
+      "price": "283.61",
+      "change_amount": "-15.14",
+      "change_percentage": "-5.0678%",
+      "volume": "16937018",
       "market_cap": 0
     }
   ],
-  "last_updated": "2026-12-03 13:23:19 US/Eastern",
-  "fetched_at": "2026-12-03T18:23:19Z"
+  "last_updated": "2026-12-04 05:23:56 US/Eastern",
+  "fetched_at": "2026-12-04T10:23:56Z"
 }
