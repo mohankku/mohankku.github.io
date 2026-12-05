@@ -1,6 +1,9 @@
 # Home page news feed, newest first. Each item links to `url`, which is a site
 # path (/2026/11/21/post-slug.html) or a full https:// address. `text` is
 # markdown for emphasis only; don't put links in it, the whole item is a link.
+- date: 2026-12-05
+  url: /2026/12/05/llm-rs-two-biggest-gpu-wins.html
+  text: "A deep dive into the two biggest single-GPU wins in llm-rs: **warp-per-row decode kernels** (2x) and **MoE work grouped by expert** on the GPU (2.8x)."
 - date: 2026-11-22
   url: /2026/11/22/llm-rs-qwen3-moe-vs-llama-cpp.html
   text: "Compared llm-rs with **llama.cpp** on the Qwen3-30B-A3B mixture-of-experts model: ahead with 16 requests, and 5.8x faster with most experts off the GPU."
