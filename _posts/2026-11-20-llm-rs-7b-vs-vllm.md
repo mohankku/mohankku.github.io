@@ -67,4 +67,4 @@ Under load, Marlin's batched GEMM is still ahead of llm-rs's decode GEMM, which 
 
 ## Next
 
-The FP8 KV cache now has its own fast attention kernel too. It halves the cache traffic and runs 1.14–1.35x faster than BF16 attention at 16 or more decodes. At these 2.5k-token contexts, though, attention is too small a share of the step for that to show in serving. For now FP8 mainly buys cache capacity, and its speed should pay off at longer contexts. Next up are the smaller pieces of the single-request step and the batched decode GEMM. All of the numbers above, plus the runs behind them, are in the repo's `docs/PERF.md`.
+The FP8 KV cache now has its own fast attention kernel too. It halves the cache traffic and runs 1.14–1.35x faster than BF16 attention at 16 or more decodes. At these 2.5k-token contexts, though, attention is too small a share of the step for that to show in serving. For now FP8 mainly buys cache capacity, and its speed should pay off at longer contexts. Next up are the smaller pieces of the single-request step and the batched decode GEMM.

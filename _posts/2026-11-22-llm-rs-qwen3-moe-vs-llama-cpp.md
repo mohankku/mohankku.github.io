@@ -135,5 +135,3 @@ These are the caveats I'd want to know as a reader:
 - **One request, all on the GPU:** llm-rs is 0.5 ms per token behind llama.cpp. A profile should show whether the gap is in the experts, in attention, or in the many small kernels between them.
 - **Paging under load:** overlap the expert copies with computing the previous layer, give more slots to layers that miss more, and cap the KV cache so paging actually frees GPU memory.
 - **Bigger batches:** above 16 requests each expert gets more tokens per step, and the decode kernel's chunks of four and the switch to the tensor-core path need retuning.
-
-All the numbers are in the llm-rs repo's `docs/PERF.md`.

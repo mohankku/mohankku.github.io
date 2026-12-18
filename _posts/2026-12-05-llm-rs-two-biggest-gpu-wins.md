@@ -415,5 +415,3 @@ Both stories have the same arc: an obvious kernel, a profile that pointed somewh
 - **Q/K/V at 48% of bandwidth** on the dense path: too few warps for narrow rows.
 - **Expert paging** when experts don't fit on the GPU. It's still PCIe-bound under load: 16 requests touch about 80 experts per layer, and grouping doesn't change how many bytes cross the bus.
 - **Admission under heavy load:** an expected-growth reservation, so that 128 concurrent requests don't preempt each other for KV-cache blocks.
-
-All the measurements behind this post are in the llm-rs repo's `docs/PERF.md`.

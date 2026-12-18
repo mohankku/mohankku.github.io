@@ -80,4 +80,4 @@ Each token has to stream about 15.7 GB of weights: 13 GB of INT4 projections plu
 - **Other entry points.** Only the serving engine runs the model; llm-rs's single-request `generate` path refuses it for now.
 - **Images.** The vision encoder isn't supported, so this is text-only Muse Glimmer.
 
-The bigger lesson is about checking. Porting a new architecture is mostly careful reading. A checkpoint too big to load is no reason to skip comparing against the reference: truncate the model and compare a prefix that covers every kind of layer, and when a feature isn't exercised, as the window wasn't here, change the config until it is. All of the numbers above are in the repo's `docs/PERF.md`.
+The bigger lesson is about checking. Porting a new architecture is mostly careful reading. A checkpoint too big to load is no reason to skip comparing against the reference: truncate the model and compare a prefix that covers every kind of layer, and when a feature isn't exercised, as the window wasn't here, change the config until it is.
