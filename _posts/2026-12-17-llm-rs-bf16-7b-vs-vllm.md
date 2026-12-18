@@ -95,5 +95,3 @@ A 64-row step's GEMMs dropped from ~30.5 to ~26.7 ms, and c64's inter-token late
 vLLM still leads by **6% at c16, 10% at c64, and 5% on 2,048-token prompts**. At 64 rows our GEMMs take ~26.7 ms against a ~20 ms floor, and the prefill GEMM was never designed for so few rows. The next kernel is a GEMM for small batches. It would take BF16 activations via `cp.async` and keep more weight tiles in flight, so it streams weights at the gemvs' rate while the tensor cores work.
 
 A few caveats. This is one Ampere card (no FP8 tensor cores) and one dense model. Lengths are fixed and outputs run with `ignore_eos`, with no shared prefixes, so prefix caching plays no part. At 256 in / 256 out, half the GPU work is prefill even though AIPerf reports output tokens. The FP8-values KV cache in the tuned llm-rs setting is lossless here, but it isn't what vLLM ran.
-
-As always, every number above, plus the profiles and kernel sweeps behind them, is in the llm-rs repo's `docs/PERF.md`.
