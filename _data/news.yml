@@ -1,6 +1,9 @@
 # Home page news feed, newest first. Each item links to `url`, which is a site
 # path (/2026/11/21/post-slug.html) or a full https:// address. `text` is
 # markdown for emphasis only; don't put links in it, the whole item is a link.
+- date: 2026-12-18
+  url: /2026/12/18/llm-rs-vs-vllm-a40.html
+  text: "Reran llm-rs vs vLLM on an **A40**, the same chip as the A5000: llm-rs is **9% ahead for one request**, ahead at 128-256, and within 4% elsewhere, but the best settings and kernel cutoffs changed."
 - date: 2026-12-17
   url: /2026/12/17/llm-rs-bf16-7b-vs-vllm.html
   text: "Compared llm-rs with vLLM on BF16 Qwen2.5-7B with AIPerf: **tied at 128-256 requests**, 4% ahead for one request, and **+16% at 64 requests** after moving mid-size batches to the prefill GEMM."
