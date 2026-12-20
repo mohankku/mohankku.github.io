@@ -1,6 +1,9 @@
 # Home page news feed, newest first. Each item links to `url`, which is a site
 # path (/2026/11/21/post-slug.html) or a full https:// address. `text` is
 # markdown for emphasis only; don't put links in it, the whole item is a link.
+- date: 2026-12-19
+  url: /2026/12/19/llm-rs-why-rust.html
+  text: "Why llm-rs is **Rust from the HTTP server to the GPU kernels**: about **520 vLLM and SGLang bug reports** are the kind a Rust build rejects, and what Rust doesn't fix."
 - date: 2026-12-18
   url: /2026/12/18/llm-rs-vs-vllm-a40.html
   text: "Reran llm-rs vs vLLM on an **A40**, the same chip as the A5000: llm-rs is **9% ahead for one request**, ahead at 128-256, and within 4% elsewhere, but the best settings and kernel cutoffs changed."
